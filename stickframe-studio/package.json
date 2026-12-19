@@ -1,0 +1,29 @@
+{
+  "name": "stickframe-studio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Stickframe — a browser studio for 2D stickman story videos: animated characters, scenes, timeline, sound, and 1080p MP4 export.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "kokoro-js": "1.2.1",
+    "lucide-react": "^1.60.0",
+    "mediabunny": "1.66.8",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.1.0",
+    "typescript": "^5.9.0",
+    "vite": "^8.3.0"
+  }
+}
